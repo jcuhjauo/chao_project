@@ -10,6 +10,11 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  
+  /* 🌟 在這裡加入您的專屬莫蘭迪色系 */
+  --color-primary: #85898A;
+  --color-primary-dark: #707475;
+  --color-secondary: #B8BCBC;
 }
 
 @media (prefers-color-scheme: dark) {
