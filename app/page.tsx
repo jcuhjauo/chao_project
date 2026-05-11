@@ -233,19 +233,14 @@ export default function Home() {
                       <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center shrink-0">
                         <Mail size={20} />
                       </div>
-                      <span className="font-medium text-lg">hello@example.com</span>
+                      <span className="font-medium text-lg">juju11241103@gmail.com</span>
                     </div>
-                    <div className="flex items-center gap-4">
-                      <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center shrink-0">
-                        <Phone size={20} />
-                      </div>
-                      <span className="font-medium text-lg">+886 912 345 678</span>
-                    </div>
+                    
                     <div className="flex items-center gap-4">
                       <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center shrink-0">
                         <MapPin size={20} />
                       </div>
-                      <span className="font-medium text-lg">台北市, 台灣</span>
+                      <span className="font-medium text-lg">新北市, 臺灣</span>
                     </div>
                   </div>
                 </div>
